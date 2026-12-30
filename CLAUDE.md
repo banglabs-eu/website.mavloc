@@ -1,7 +1,8 @@
 # CLAUDE.md
 
 The website of MAVLOC, https://mavloc.bang-labs.eu: one page that explains what the app does. Plain HTML and CSS, no build step, no scripts.
-GitHub Pages serves this repo's files from `main` as they are, so a push is live within a few minutes. **The repo is public.**
+Cloudflare Workers serves this repo's files from `main` as they are (`wrangler.jsonc`; the project there is `mavloc`), so a push is live within a
+few minutes. A file that isn't part of the site goes in `.assetsignore`. **The repo is public.**
 
 - **The look is that of bang-labs.eu/snippets/ and /tasks/** (owner, 2026-12-30). `site.css` begins with a copy of what those pages use from
   the `website` repo; change them together.

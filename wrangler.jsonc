@@ -1,0 +1,9 @@
+// How Cloudflare serves this repo: its files as they are, no build. `npx wrangler deploy` reads it.
+{
+  "name": "mavloc",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
