@@ -5,8 +5,8 @@ GitHub Pages serves this repo's files from `main` as they are, so a push is live
 
 - **The look is that of bang-labs.eu/snippets/ and /tasks/** (owner, 2026-12-30). `site.css` begins with a copy of what those pages use from
   the `website` repo; change them together.
-- **Say only what the app does today.** The app is `../ios.mavloc-cs`. When a storage service, CarPlay or the App Store becomes real, change the
-  page's words: "Cloud accounts", "CarPlay" and the "In development" line.
+- **Say only what the app does today.** The app is `../ios.mavloc-cs`. When a storage service or the App Store becomes real, change the page's
+  words: "Cloud accounts" and the two "internal testing" lines. CarPlay is left out until it is in the App Store version (owner, 2026-12-30).
 - **The privacy section says what `PrivacyView` in the app says.** Change both together.
 - **The pictures** in `shots/` are the real app on a simulator, playing CC0 music from `../libtune/demo` with covers drawn by its `get-music`.
   Never photograph a real library: its covers belong to others. 630 × 1368 JPEG. `og.png` (1200 × 630) is the link preview.
