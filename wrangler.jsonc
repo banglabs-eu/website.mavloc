@@ -2,6 +2,9 @@
 {
   "name": "mavloc",
   "compatibility_date": "2026-12-01",
+  // Makes the DNS record and the certificate too.
+  "routes": [{ "pattern": "mavloc.bang-labs.eu", "custom_domain": true }],
+  "workers_dev": false,
   "assets": {
     "directory": "./",
     "not_found_handling": "404-page"
