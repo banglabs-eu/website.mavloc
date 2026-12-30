@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAVLOC — a music player for your own FLAC and MP3 files, in your own cloud</title>
+    <meta name="description" content="MAVLOC is a music player for iPhone, iPad and Apple Watch that plays the music you own from your own cloud storage or phone. Lossless FLAC, Cover Flow, lyrics, a visualizer. No subscription service, no server in between.">
+    <link rel="canonical" href="https://mavloc.bang-labs.eu/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MAVLOC — the music you own, wherever you are">
+    <meta property="og:description" content="A music player for iPhone, iPad and Apple Watch that plays your own files, untouched and lossless, from your own cloud storage.">
+    <meta property="og:url" content="https://mavloc.bang-labs.eu/">
+    <meta property="og:site_name" content="MAVLOC">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://mavloc.bang-labs.eu/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="MAVLOC — the music you own, wherever you are">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- SEO -->
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Bang Labs">
+    <meta name="theme-color" content="#0a0a0f">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "MAVLOC",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "iOS 26, iPadOS 26, watchOS 26",
+        "url": "https://mavloc.bang-labs.eu/",
+        "description": "A music player that plays the music you own from your own cloud storage or phone, untouched and lossless.",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Bang Labs",
+            "url": "https://bang-labs.eu"
+        }
+    }
+    </script>
+
+    <link rel="stylesheet" href="/site.css">
+</head>
+<body>
+    <div class="bg-glow bg-glow--1"></div>
+    <div class="bg-glow bg-glow--2"></div>
+
+    <main class="page">
+        <a class="page__home" href="https://bang-labs.eu/">&#8592; Bang Labs</a>
+
+        <header class="mast">
+            <span class="mast__mark">{MV}</span>
+            <h1 class="mast__slogan">The music you own, wherever you are.</h1>
+            <p class="mast__lede">
+                MAVLOC is a music player for the files you already have. It plays
+                them straight from your own cloud storage or your phone,
+                untouched and lossless, on iPhone, iPad and Apple Watch.
+            </p>
+            <div class="cta">
+                <a class="cta--primary" href="#features">See what it does</a>
+                <a class="cta--ghost" href="#privacy">Privacy</a>
+            </div>
+            <p class="cta__note">In development. MAVLOC is not on the App Store yet.</p>
+        </header>
+
+        <div class="phones">
+            <figure class="phone"><img src="/shots/player.jpg" width="630" height="1368" alt="The player: a large cover, stars, and FLAC at 1,047 kbit/s"><figcaption>The player</figcaption></figure>
+            <figure class="phone"><img src="/shots/halo.jpg" width="630" height="1368" alt="The Halo visualizer: a ring of light that moves with the song"><figcaption>Halo</figcaption></figure>
+            <figure class="phone"><img src="/shots/dj.jpg" width="630" height="1368" alt="The DJ visualizer: a record to scratch, with five boosts beside it"><figcaption>DJ</figcaption></figure>
+        </div>
+
+        <section class="section">
+            <span class="section__kicker">What it is</span>
+            <h2>Your collection, not a rented one</h2>
+            <p>
+                You bought the records, ripped the CDs and downloaded the
+                albums. MAVLOC treats that as the collection it is: albums with
+                their covers, in the order they were made to be heard, with
+                nothing you don't own mixed in.
+            </p>
+            <p>
+                There is no catalogue to subscribe to and no server of ours. You
+                point it at the folder where your music is, and it reads the
+                tags, finds the covers and builds your library on the phone.
+            </p>
+            <p class="formats">FLAC, Apple Lossless, AAC, MP3, WAV and AIFF.</p>
+        </section>
+
+        <section class="section">
+            <span class="section__kicker">Where your music is</span>
+            <h2>Plays from the storage you already have</h2>
+            <p>
+                The phone talks to your storage itself, and only ever reads.
+                Songs play while they are being fetched, so a large lossless
+                library doesn't have to fit on your phone.
+            </p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Folders</h3>
+                    <p>Any folder you choose in the iPhone's file browser: on the phone, in iCloud Drive or on a server.</p>
+                </div>
+                <div class="card">
+                    <h3>WebDAV</h3>
+                    <p>Nextcloud, ownCloud, a NAS at home, and anything else that speaks it.</p>
+                </div>
+                <div class="card">
+                    <h3>Cloud accounts</h3>
+                    <p>Signing in to pCloud directly is being connected now. Google Drive, OneDrive and Dropbox are planned after it.</p>
+                </div>
+                <div class="card">
+                    <h3>Downloads</h3>
+                    <p>Keep an album or a playlist on the phone, and it plays with no network at all.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="beside">
+                <div>
+                    <span class="section__kicker">Key feature</span>
+                    <h2>Albums come first</h2>
+                    <p>
+                        Flick through your covers in Cover Flow, or see them all
+                        in a grid. Discs of one album are joined, second copies
+                        are left out, and an album played in its order runs on
+                        as it was recorded, with no gap between the songs.
+                    </p>
+                    <p>
+                        You can also browse by artist, genre or song, and search
+                        everything at once.
+                    </p>
+                </div>
+                <figure class="phone"><img src="/shots/album.jpg" width="630" height="1368" loading="lazy" alt="An album's page with its cover, songs and stars"></figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <span class="section__kicker">Key feature</span>
+            <h2>The file you own is the file you hear</h2>
+            <p>
+                Songs are played as they are, never converted to something
+                smaller. What you can change is up to you.
+            </p>
+            <div class="cards">
+                <div class="card">
+                    <h3>Crossfade</h3>
+                    <p>Let one song pass into the next, for as long as you like. Albums in order keep their own transitions.</p>
+                </div>
+                <div class="card">
+                    <h3>Even volume</h3>
+                    <p>Loud songs are turned down so that all are about as loud. Nothing else is done to them.</p>
+                </div>
+                <div class="card">
+                    <h3>An equalizer for each song</h3>
+                    <p>Fix the one recording that needs it, and leave the rest alone.</p>
+                </div>
+                <div class="card">
+                    <h3>AirPlay</h3>
+                    <p>Send the music to the speakers in the room, from the player.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="beside">
+                <div>
+                    <span class="section__kicker">Key feature</span>
+                    <h2>Something to look at while you listen</h2>
+                    <p>
+                        The player has three faces: the cover, the words and a
+                        visualizer that moves with the song itself. Turn the
+                        phone, dim the room, or take over the record.
+                    </p>
+                </div>
+                <figure class="phone"><img src="/shots/hifi.jpg" width="630" height="1368" loading="lazy" alt="The Hi-Fi visualizer: the lit display of an amplifier"></figure>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <h3>Lyrics in time</h3>
+                    <p>Words that follow the song, from your own files or looked up when you open them.</p>
+                </div>
+                <div class="card">
+                    <h3>Halo and Hi-Fi</h3>
+                    <p>A ring of light in the cover's colours, or the display of a good amplifier.</p>
+                </div>
+                <div class="card">
+                    <h3>DJ</h3>
+                    <p>Take hold of the record and scratch it, with boosts to play with.</p>
+                </div>
+                <div class="card">
+                    <h3>Nightstand</h3>
+                    <p>A dark clock beside the bed, with a timer that fades the music out.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <span class="section__kicker">Key feature</span>
+            <h2>It gets to know your music</h2>
+            <p>
+                Give songs stars, make playlists, and tell shuffle which songs
+                to leave out. Every play is counted on your phone, and MAVLOC
+                uses that to greet you with your own music: what you had on
+                last, songs you love but haven't heard for a long time, albums
+                you never played, and your year in music.
+            </p>
+        </section>
+
+        <section class="section">
+            <span class="section__kicker">The rest of it</span>
+            <h2>At home on Apple devices</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Apple Watch</h3>
+                    <p>Send an album or a playlist to the watch, and play it to your headphones without the phone.</p>
+                </div>
+                <div class="card">
+                    <h3>Siri and Shortcuts</h3>
+                    <p>Ask for an album, an artist, a playlist or a song, give stars, or set the sleep timer.</p>
+                </div>
+                <div class="card">
+                    <h3>Widgets</h3>
+                    <p>For the Home Screen and Lock Screen, and buttons for Control Center and the Action button.</p>
+                </div>
+                <div class="card">
+                    <h3>CarPlay</h3>
+                    <p>Built. Apple has to approve it before it can be switched on.</p>
+                </div>
+                <div class="card">
+                    <h3>iPad</h3>
+                    <p>The same library with room for your covers.</p>
+                </div>
+                <div class="card">
+                    <h3>Comments on songs</h3>
+                    <p>Write about a song or a moment in it. Connect <a href="https://bang-labs.eu/snippets/">Snippets</a> to keep your comments there.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="privacy">
+            <span class="section__kicker">Privacy</span>
+            <h2>Bang Labs sees none of it</h2>
+            <p>
+                There is no server of ours between you and your music. We don't
+                see your files, your storage account or what you play. Your
+                playlists, stars and plays are on your device and in its backup.
+            </p>
+            <p>
+                When an album has no cover, its artist, title and a few song
+                names are looked up at Deezer. When a song has no words of its
+                own, its artist, title, album and length are looked up at
+                LRCLIB. You can turn both off. Song comments go to your own
+                Snippets account, and only if you connect it.
+            </p>
+        </section>
+
+        <section class="sibling">
+            <p class="sibling__pair">Your music. Your cloud. <span>Your rules.</span></p>
+            <p>
+                MAVLOC is said <em>Mav-lock</em>: music, albums, visualizer,
+                lyrics, own, cloud. It is in development, for iPhone and iPad
+                with iOS 26 or later.
+            </p>
+        </section>
+
+        <p class="page__foot">
+            A <a href="https://bang-labs.eu/">Bang Labs</a> product. The pictures show free music (CC0) with covers drawn for it.
+        </p>
+    </main>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# CLAUDE.md
+
+The website of MAVLOC, https://mavloc.bang-labs.eu: one page that explains what the app does. Plain HTML and CSS, no build step, no scripts.
+GitHub Pages serves this repo's files from `main` as they are, so a push is live within a few minutes. **The repo is public.**
+
+- **The look is that of bang-labs.eu/snippets/ and /tasks/** (owner, 2026-12-30). `site.css` begins with a copy of what those pages use from
+  the `website` repo; change them together.
+- **Say only what the app does today.** The app is `../ios.mavloc-cs`. When a storage service, CarPlay or the App Store becomes real, change the
+  page's words: "Cloud accounts", "CarPlay" and the "In development" line.
+- **The privacy section says what `PrivacyView` in the app says.** Change both together.
+- **The pictures** in `shots/` are the real app on a simulator, playing CC0 music from `../libtune/demo` with covers drawn by its `get-music`.
+  Never photograph a real library: its covers belong to others. 630 × 1368 JPEG. `og.png` (1200 × 630) is the link preview.
+- **No download or contact button yet**: there is nothing to download, and the owner has not chosen an address for people to write to.
