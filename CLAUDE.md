@@ -1,11 +1,12 @@
 # CLAUDE.md
 
-The website of MAVLOC, https://mavloc.bang-labs.eu: one page that explains what the app does. Plain HTML and CSS, no build step, no scripts.
+The website of Mavloc, https://mavloc.bang-labs.eu: one page that explains what the app does. Plain HTML and CSS, no build step, no scripts.
 Cloudflare Workers serves this repo's files from `main` as they are (`wrangler.jsonc`; the project there is `mavloc`), so a push is live within a
 few minutes. A file that isn't part of the site goes in `.assetsignore`. **The repo is public.**
 
 - **The look is that of bang-labs.eu/snippets/ and /tasks/** (owner, 2026-12-30). `site.css` begins with a copy of what those pages use from
   the `website` repo; change them together.
+- **Write "Mavloc", never in capitals** except the drawn logo (owner, 2026-12-31): Siri and screen readers spell capitals out.
 - **Say only what the app does today.** The app is `../ios.mavloc-cs`. When a storage service or the App Store becomes real, change the page's
   words: "Cloud accounts" and the two "internal testing" lines. CarPlay is left out until it is in the App Store version (owner, 2026-12-30).
 - **The privacy section says what `PrivacyView` in the app says.** Change both together.

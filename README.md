@@ -1,3 +1,3 @@
 # website.mavloc
 
-The website of MAVLOC: https://mavloc.bang-labs.eu
+The website of Mavloc: https://mavloc.bang-labs.eu
