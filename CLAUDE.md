@@ -9,7 +9,8 @@ few minutes. A file that isn't part of the site goes in `.assetsignore`. **The r
 - **Write "Mavloc", never in capitals** except the drawn logo (owner, 2026-12-31): Siri and screen readers spell capitals out.
 - **Say only what the app does today.** The app is `../ios.mavloc-cs`. When a storage service or the App Store becomes real, change the page's
   words: "Cloud accounts" and the two "internal testing" lines. CarPlay is left out until it is in the App Store version (owner, 2026-12-30).
-- **The privacy section says what `PrivacyView` in the app says.** Change both together.
+- **`privacy.html` has the words of `PrivacyView` in the app**, and the front page's privacy section sums them up. Change all three together.
+- **`support.html` and `privacy.html` are the App Store's support and privacy addresses** (`/support`, `/privacy`): never move them.
 - **The pictures** in `shots/` are the real app on a simulator, playing CC0 music from `../libtune/demo` with covers drawn by its `get-music`.
   Never photograph a real library: its covers belong to others. 630 × 1368 JPEG. `og.png` (1200 × 630) is the link preview.
-- **No download or contact button yet**: there is nothing to download, and the owner has not chosen an address for people to write to.
+- **People write to apple@bkjems.eu** (owner, 2027-01-02), as for GlyphClock. No download button until Mavloc is in the App Store.
